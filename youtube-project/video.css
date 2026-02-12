@@ -1,0 +1,125 @@
+.video-box{ 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr  ;
+    column-gap: 20px;
+    row-gap: 40px;
+
+
+}
+
+.thumbnail{
+    width: 100%;
+}
+
+
+.author-pic{
+    width: 40px;
+    border-radius: 100%;
+}
+
+.about-video{
+    margin-left: 10px;
+    
+
+}
+
+.video-info{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 40px 1fr;
+}
+
+.author-details{
+    margin-top: 8px;
+    font-size: 12px;
+    color: rgb(95, 95, 95);
+    font-weight: 400px;
+}
+.video-stats{
+    margin-top: 3px;
+    font-size: 12px;
+    color: rgb(95, 95, 95);
+    font-weight: 400px;
+}
+.video-title{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.header{
+    height: 63px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(236, 236, 236);
+    margin-bottom: 25px;
+    
+}
+.left-section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 24px;
+
+}
+
+.hamburger-menu{
+    height: 26px;
+    margin-right: 24px;
+}
+.youtube-logo{
+    height: 22px;
+}
+
+
+.middle-section{
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 30px;
+    max-width: 530px;
+    display: flex;
+    align-items: center;
+}
+.search-bar{
+    padding: 11px;
+    width: 600px;
+    border: 1px solid rgb(204, 204, 204);
+    font-size: 18px;
+    color: rgb(190, 190, 190);
+    font-family: Roboto,Arial;
+    border-radius: 4px;
+
+}
+.search-icon{
+    width: 25px;
+    background-color: rgb(247, 247, 247);
+    padding: 9px 20px;
+    border: 1px solid rgb(204, 204, 204);
+    margin-left: -1px;
+}
+.voice-search{
+    width: 26px;
+    background-color: rgb(250, 248, 248);
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 100%;
+
+}
+
+
+.right-section{
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 30px;
+
+}
+.right-section img{
+    width: 30px;
+}
+.my-profile{
+    border-radius: 100%;
+    width: 35px;
+}
